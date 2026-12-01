@@ -12,7 +12,7 @@ A multi-tenant online casino platform made of three web applications that share 
 | Back office | Angular, TypeScript, NG-ZORRO, ApexCharts | What the operator's staff use: players, payments, risk, bonuses, content |
 | Affiliate portal | Angular, TypeScript, Angular Material, ApexCharts | What partners use: campaigns, commission plans, reports, postbacks |
 
-All three talk to a Java API over REST, with WebSockets for live updates. The API is not part of this showcase.
+All three talk to a Java (Spring Boot) API over REST, with WebSockets for live updates.
 
 ## Casino front end
 
@@ -48,6 +48,16 @@ The admin panel covers the day-to-day work of running a casino:
 - **Payments** history.
 - **Postbacks** for registration and first-time-deposit events, with URL parameters.
 
+## Back end (Java, Spring Boot)
+
+On the API I designed and built these systems:
+
+- **Multi-tenancy.** One deployment serves several brands, each with its own configuration, content and theme.
+- **Risk scoring.** Configurable rules score a player when an event matches their conditions; high scores land in a review queue for staff.
+- **Tournaments.** Prize pools, wager-based scoring and leaderboards.
+- **Points market.** Players earn points and redeem them for rewards, with stock limits and a purchase history.
+- **Bonus campaigns.** Campaigns players opt into, with wagering requirements and rollover tracking.
+
 ## How it was built
 
-I designed and built the three front-end applications end to end.
+I designed and built the three front-end applications end to end, and the back-end systems listed above.
